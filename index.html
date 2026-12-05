@@ -15,8 +15,8 @@
       --clr-secondary: hsl(228, 45%, 44%);
       --clr-neutral: hsl(0, 0%, 42%);
     }
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution { font-size: clamp(0.6875rem, 0.6rem + 0.5vw, 0.875rem); text-align: center; }
+    .attribution a { color: var(--clr-secondary); }
 
     body{
       background-color: var(--clr-primary);
@@ -75,7 +75,7 @@
     .card-author-container{
       display: flex;
       align-items: center;
-      padding-bottom: 1.25em;
+      padding-block-end: 1.25em;
     }
     .card-avatar{
       display: inline-block;

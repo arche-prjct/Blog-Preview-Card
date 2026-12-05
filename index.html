@@ -16,7 +16,6 @@
     body{
       background-color: hsl(47, 88%, 63%);
       font-family: 'Figtree', sans-serif;
-      max-height: auto;
     }
     .container{
       display: flex;
@@ -26,7 +25,7 @@
     }
     .card{
       background-color: white;
-      width: 360px;
+      width: 22.5em;
       border-radius: 20px;
       box-sizing: border-box;
       border: 1px solid black;
@@ -34,25 +33,23 @@
     }
     .card-image{
       display: block;
-      width: 315px;
+      width: 19.7em;
       border-radius: 20px;
-      margin: auto;
-      margin-top: 20px;
+      margin: 20px;
     }
     .card-category{
       background-color: hsl(47, 88%, 63%);
       display: inline-block;
       padding: 5px 10px;
       border-radius: 5px;
-      margin-left: 22px;
-      margin-top: 20px;
+      margin: 20px;
     }
     .card-date{
-      margin-left: 23px;
+      margin: 20px;
       margin-top: 1px;
     }
     .card-title{
-      margin-left: 23px;
+      margin: 20px;
       margin-top: 1px;
       font-size: 1.5em;
       font-weight: 800;
@@ -66,13 +63,12 @@
       font-weight: 800;
     }
     .card-description{
-      margin-left: 23px;
+      margin: 20px;
       margin-top: 1px;
-      margin-right: 20px;
       color: hsl(0, 0%, 42%);
     }
     .card-author-container{
-      DISPLAY: flex;
+      display: flex;
       align-items: center;
       padding-bottom: 20px;
     }
@@ -92,13 +88,13 @@
 
   <main class="container">
     <div class="card">
-      <img src="assets/images/illustration-article.svg" class="card-image">
+      <img src="assets/images/illustration-article.svg" alt="Article Illustration" class="card-image">
       <p class="card-category"><strong>Learning</strong></p>
       <p class="card-date">Published 21 Dec 2023</p>
       <h1 class="card-title">HTML & CSS foundations</h1>
       <p class="card-description">Build a solid foundation and learn how to create websites using HTML and CSS.</p>
       <div class="card-author-container">
-        <img src="assets/images/image-avatar.webp" class="card-avatar">
+        <img src="assets/images/image-avatar.webp" alt="Greg Hooper's avatar" class="card-avatar">
         <p class="card-author"><strong>Greg Hooper</strong></p>
       </div>
     </div>
